@@ -1,7 +1,7 @@
 # EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
-Reg: 212225040338
-Name: Rishwanth S V
+Reg: 212225240158
+Name: Sri jayakrishna E
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
 b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
